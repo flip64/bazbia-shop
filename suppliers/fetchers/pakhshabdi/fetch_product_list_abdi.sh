@@ -27,7 +27,7 @@ if [ $? -ne 0 ]; then
 fi
 
 cd "$PROJECT_DIR" || exit 1
-
+export PYTHONPATH="/home/bazbiair/bazbia:$PYTHONPATH"
 echo "-------------------------------------"
 echo "شروع Fetcher: $(date)"
 
